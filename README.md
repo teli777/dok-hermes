@@ -1,13 +1,15 @@
-# Miniaplikacja w Telegramie
+# Hermes
 
-To okno rozmowy otwierane z bota, nie zwykła strona do bookmarka. Wejście z samej przeglądarki jest zamknięte. Tak wygląda ten komunikat:
+Polski · [English](README.en.md)
+
+Okno rozmowy otwierane z bota w Telegramie. To nie jest zwykła strona do zapisania w zakładkach. Wejście z samej przeglądarki jest zamknięte.
 
 ![Brak logowania](images/hermes.png)
 
 ## Jak wejść
 
 1. Otwórz rozmowę z botem w Telegramie.
-2. Użyj przycisku menu bota, nie wklejaj adresu w przeglądarce.
-3. Dopiero po tym sprawdź, czy rozmowa odpowiada.
+2. Użyj przycisku menu bota. Nie wklejaj adresu w przeglądarce.
+3. Dopiero wtedy sprawdź, czy rozmowa odpowiada.
 
-Sam komunikat na zrzucie nie oznacza, że rozmowa działa. Wnętrza po zalogowaniu tu nie ma.
+Zrzut pokazuje tylko odmowę. Nie ma zdjęcia wnętrza po wejściu z Telegrama, więc sam komunikat nie dowodzi, że rozmowa działa.
