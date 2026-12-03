@@ -1,15 +1,15 @@
-# Hermes
+# Agent Hermes
 
 Polski · [English](README.en.md)
 
-Okno rozmowy otwierane z bota w Telegramie. To nie jest zwykła strona do zapisania w zakładkach. Wejście z samej przeglądarki jest zamknięte.
+Hermes jest agentem w [studio.imbir.media](https://studio.imbir.media/) i w Telegramie. Tam też przeniesiono odpowiedzi pod postami.
 
-![Brak logowania](images/hermes.png)
+Zwykła przeglądarka nie wpuszcza do miniaplikacji. Tak wygląda ta odmowa:
 
-## Jak wejść
+![Odmowa w przeglądarce](images/hermes.png)
 
-1. Otwórz rozmowę z botem w Telegramie.
-2. Użyj przycisku menu bota. Nie wklejaj adresu w przeglądarce.
-3. Dopiero wtedy sprawdź, czy rozmowa odpowiada.
+Wejście jest przyciskiem menu bota w Telegramie. W rozmowie wybiera się model.
 
-Zrzut pokazuje tylko odmowę. Nie ma zdjęcia wnętrza po wejściu z Telegrama, więc sam komunikat nie dowodzi, że rozmowa działa.
+![Wybór modelu](images/modele.png)
+
+Nie ma osobnego zrzutu wnętrza miniaplikacji po tym wejściu. Jest odmowa przeglądarki i wybór modelu w Telegramie.

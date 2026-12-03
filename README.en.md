@@ -1,15 +1,15 @@
-# Hermes
+# Agent Hermes
 
 English · [Polski](README.md)
 
-A chat window opened from a Telegram bot. It is not an ordinary page to bookmark. Opening the address in a browser is blocked.
+Hermes is the agent in [studio.imbir.media](https://studio.imbir.media/) and in Telegram. Replies under posts were moved there too.
 
-![Not signed in](images/hermes.png)
+An ordinary browser is not allowed into the mini app. This is that refusal:
 
-## How to enter
+![Browser refusal](images/hermes.png)
 
-1. Open the chat with the bot in Telegram.
-2. Use the bot’s menu button. Do not paste the address into a browser.
-3. Only then check whether the conversation answers.
+You enter with the bot’s menu button in Telegram. In the chat you choose a model.
 
-The screenshot shows only the refusal. There is no picture of the inside after you enter from Telegram, so the message alone does not prove that the chat works.
+![Model choice](images/modele.png)
+
+There is no separate screenshot of the mini app after that entry. What exists is the browser refusal and the model choice in Telegram.
